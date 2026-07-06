@@ -1,114 +1,137 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:9D4EDD,100:C77DFF&height=200&section=header&text=Manoj%20Kamepalli&fontSize=42&fontColor=ffffff"/>
-
-<h3>Full Stack Developer | MERN Stack | PHP | Python with DSA</h3>
-
-<p>
-📍 Andhra Pradesh, India &nbsp; | &nbsp;
-📧 manukamepalli8399@gmail.com
+<!-- PROFILE BANNER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=7F00FF&height=220&section=header&text=Manoj%20Kamepalli&fontSize=48&fontColor=ffffff&animation=fadeIn" />
 </p>
 
-<a href="https://github.com/Manu-2202">
-<img src="https://img.shields.io/badge/GitHub-Profile-000000?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://linkedin.com/in/ManojKamepalli">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-4B0082?style=for-the-badge&logo=linkedin"/>
-</a>
+<h3 align="center">
+  Full Stack Developer | MERN Stack | PHP Developer
+</h3>
 
-<img src="https://komarev.com/ghpvc/?username=Manu-2202&color=7F00FF&style=flat-square"/>
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I am a **Full Stack Developer** with experience in **MERN Stack** and **PHP Full Stack Development**, building secure and scalable web applications.
-
-I follow an **engineering-first approach**, focusing on performance, maintainability, and clean architecture.  
-I am also strengthening my **problem-solving skills using Python with Data Structures & Algorithms**, building strong computer science fundamentals.
+<p align="center">
+📍 Piduguralla, Andhra Pradesh, India &nbsp;|&nbsp;
+📞 +91-7569298399 &nbsp;|&nbsp;
+📧 manukamepalli839@gmail.com
+</p>
 
 ---
 
-## 🧰 Tech Stack
+## 🚀 About Me
 
-**Languages**
-- JavaScript
-- Python
-- PHP
-- HTML, CSS
+I am a passionate **Full Stack Developer** with a strong foundation in **MERN Stack, PHP**, and backend engineering.  
+I enjoy building **scalable, secure, and high-performance web applications** with real-world impact.
 
-**Frontend**
-- React.js
-- Bootstrap
-
-**Backend & Databases**
-- Node.js, Express.js
-- MongoDB
-- MySQL
-
-**Tools**
-- Git & GitHub
-- Linux
-- VS Code
+- Strong in **REST APIs & Authentication**
+- Hands-on with **Databases & Performance Optimization**
+- Problem solving using **Python + DSA**
 
 ---
 
-## 🤖 AI / ML & Problem Solving
+## 🎯 Core Focus Areas
 
-| Area | Level |
-|----|----|
-| Python with DSA | Advanced |
-| Problem Solving | Advanced |
-| Applied AI Concepts | Intermediate |
+- Software Engineering & Product Development  
+- Full Stack Web Applications  
+- REST APIs & Secure Authentication  
+- Database Optimization & Performance  
+- AI-Assisted Development & Problem Solving  
 
 ---
 
-## 🚀 Projects
+## 🛠️ Tech Stack
+
+### 💻 Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=js,python,php,html,css" />
+</p>
+
+### 🎨 Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=react,bootstrap,html,css" />
+</p>
+
+### ⚙️ Backend & Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,php" />
+</p>
+
+### ☁️ Cloud, DevOps & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode" />
+</p>
+
+---
+
+## 🤖 AI / ML Expertise
+
+| Domain | Proficiency | Details |
+|------|------------|--------|
+| Python with DSA | ⭐⭐⭐⭐⭐ | Strong problem solving using DSA |
+| Applied AI Concepts | ⭐⭐⭐⭐☆ | AI-assisted development |
+| Data Handling | ⭐⭐⭐⭐☆ | Data processing & analytics |
+| Problem Solving | ⭐⭐⭐⭐⭐ | Real-world scalable solutions |
+
+---
+
+## 📌 Featured Projects
 
 ### 🛒 E-Kart Application
-- MERN Stack based e-commerce platform
-- Razorpay payment integration
-- JWT authentication
+- MERN Stack E-commerce platform  
+- Razorpay Payment Integration  
+- JWT Authentication & Admin Dashboard  
 
-### 📋 Todo List App
-- Full CRUD operations
-- React state management
-- REST APIs
-
-### 🎓 Student Portal
-- 200+ users supported
-- Optimized MongoDB queries (30% faster)
+**Tech:** MERN, Razorpay, JWT  
 
 ---
 
-## 💼 Experience
+### ✅ Todo List App
+- Full CRUD application  
+- REST API based architecture  
+- Clean UI with React  
 
-**Full Stack Developer Intern – GaganSoft / DV Soft**  
-*Jan 2023 – Feb 2026*
+**Tech:** MERN, REST API, React  
 
-- Built backend modules using PHP & MySQL
-- Delivered multiple production applications
-- Improved DB performance by 35%
+---
+
+### 🎓 Student Portal
+- Student management system  
+- Secure login & role-based access  
+- Optimized MongoDB queries  
+
+**Tech:** MERN, MongoDB, JWT  
 
 ---
 
 ## 📊 GitHub Stats
 
-<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Manu-2202&show_icons=true&theme=radical" />
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=Manu-2202&show_icons=true&theme=midnight-purple"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Manu-2202&theme=midnight-purple"/>
-
-</div>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Manu-2202&theme=radical" />
+</p>
 
 ---
 
-<div align="center">
+## 🔗 Connect With Me
 
-“Write clean code. Build scalable systems.”
+<p>
+  <a href="https://github.com/Manu-2202">
+    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github"/>
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="mailto:manukamepalli839@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail"/>
+  </a>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:9D4EDD,100:C77DFF&height=120&section=footer"/>
+---
 
-</div>
+<p align="center">
+🔥 Open to Software Engineering & Full Stack Developer Roles  
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=7F00FF&height=120&section=footer"/>
+</p>
