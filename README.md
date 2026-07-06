@@ -1,137 +1,86 @@
-<!-- PROFILE BANNER -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=7F00FF&height=220&section=header&text=Manoj%20Kamepalli&fontSize=48&fontColor=ffffff&animation=fadeIn" />
-</p>
+<!-- HEADER -->
+<div align="center">
 
-<h3 align="center">
-  Full Stack Developer | MERN Stack | PHP Developer
-</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&text=Manoj%20Kamepalli&fontSize=50&fontColor=ffffff&color=0:7f00ff,100:000000" />
 
-<p align="center">
-📍 Piduguralla, Andhra Pradesh, India &nbsp;|&nbsp;
-📞 +91-7569298399 &nbsp;|&nbsp;
+### Full Stack Developer | MERN Stack | PHP Developer
+
+📍 Piduguralla, Andhra Pradesh, India  
+📞 +91-7569298399  
 📧 manukamepalli839@gmail.com
-</p>
+
+</div>
 
 ---
 
-## 🚀 About Me
+## 🧑‍💻 About Me
 
-I am a passionate **Full Stack Developer** with a strong foundation in **MERN Stack, PHP**, and backend engineering.  
-I enjoy building **scalable, secure, and high-performance web applications** with real-world impact.
-
-- Strong in **REST APIs & Authentication**
-- Hands-on with **Databases & Performance Optimization**
-- Problem solving using **Python + DSA**
+I am a **Full Stack Developer** with a strong foundation in **MERN Stack and PHP** development.  
+I enjoy building **scalable, secure, and real-world applications** with clean UI and optimized backend logic.
 
 ---
 
 ## 🎯 Core Focus Areas
 
-- Software Engineering & Product Development  
 - Full Stack Web Applications  
 - REST APIs & Secure Authentication  
-- Database Optimization & Performance  
-- AI-Assisted Development & Problem Solving  
+- Database Optimization  
+- Backend Performance Engineering  
+- Python with DSA  
+- AI-assisted Development
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠 Tech Stack
 
-### 💻 Languages
+### Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=js,python,php,html,css" />
+<img src="https://skillicons.dev/icons?i=js,python,php,html,css" />
 </p>
 
-### 🎨 Frontend
+### Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=react,bootstrap,html,css" />
+<img src="https://skillicons.dev/icons?i=react,bootstrap,html,css" />
 </p>
 
-### ⚙️ Backend & Databases
+### Backend & Databases
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,php" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
 </p>
 
-### ☁️ Cloud, DevOps & Tools
+### Cloud & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,vscode" />
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode" />
 </p>
 
 ---
 
-## 🤖 AI / ML Expertise
-
-| Domain | Proficiency | Details |
-|------|------------|--------|
-| Python with DSA | ⭐⭐⭐⭐⭐ | Strong problem solving using DSA |
-| Applied AI Concepts | ⭐⭐⭐⭐☆ | AI-assisted development |
-| Data Handling | ⭐⭐⭐⭐☆ | Data processing & analytics |
-| Problem Solving | ⭐⭐⭐⭐⭐ | Real-world scalable solutions |
-
----
-
-## 📌 Featured Projects
+## 🚀 Featured Projects
 
 ### 🛒 E-Kart Application
-- MERN Stack E-commerce platform  
-- Razorpay Payment Integration  
-- JWT Authentication & Admin Dashboard  
+- MERN Stack
+- JWT Authentication
+- Razorpay Integration
 
-**Tech:** MERN, Razorpay, JWT  
-
----
-
-### ✅ Todo List App
-- Full CRUD application  
-- REST API based architecture  
-- Clean UI with React  
-
-**Tech:** MERN, REST API, React  
-
----
+### 📝 Todo List App
+- MERN Stack
+- REST API
+- CRUD Operations
 
 ### 🎓 Student Portal
-- Student management system  
-- Secure login & role-based access  
-- Optimized MongoDB queries  
-
-**Tech:** MERN, MongoDB, JWT  
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Manu-2202&show_icons=true&theme=radical" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Manu-2202&theme=radical" />
-</p>
+- MERN Stack
+- Secure Login
+- Role-based Access
 
 ---
 
 ## 🔗 Connect With Me
 
 <p>
-  <a href="https://github.com/Manu-2202">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="mailto:manukamepalli839@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail"/>
-  </a>
+<a href="https://github.com/Manu-2202"><img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github"></a>
+<a href="mailto:manukamepalli839@gmail.com"><img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail"></a>
 </p>
 
 ---
 
-<p align="center">
-🔥 Open to Software Engineering & Full Stack Developer Roles  
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=7F00FF&height=120&section=footer"/>
-</p>
+⭐ *Open to Software Engineer & Full Stack Roles*
