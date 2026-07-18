@@ -7,7 +7,7 @@
 
 📍 Piduguralla, Andhra Pradesh, India  
 📞 +91-7569298399  
-📧 manukamepalli839@gmail.com
+📧 manukamepalli8399@gmail.com
 
 </div>
 
